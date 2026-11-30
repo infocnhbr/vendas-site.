@@ -1,3 +1,10 @@
+NIVEIS DOS JOGOS (ATUALIZADO)
+- Sequencia numerica, Conta rapida, Subtracao rapida, Multiplicacao, Ordem crescente, Complete a sequencia,
+  Divisivel por 3, Escalada de niveis e Pausa de atencao agora tem 5 niveis (antes 10 ou 20).
+- Conquistas ao concluir cada nivel: nivel 1 = 1, nivel 2 = 1, nivel 3 = 3, nivel 4 = 8, nivel 5 = 15.
+  Depois do nivel 5 o jogo volta ao nivel 1. Progresso antigo acima de 5 e ajustado para 5.
+- Jogo da velha com IA: niveis 1 a 5, com 5 conquistas por nivel (nivel 1 = 5, nivel 2 = 10, ... nivel 5 = 25).
+
 RECOMEÇO NO CLOUDFLARE (Workers + Durable Object como banco)
 
 ESTRUTURA

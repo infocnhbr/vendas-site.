@@ -366,7 +366,7 @@ input[type=datetime-local]{min-width:0;max-width:100%;min-height:46px;-webkit-ap
  <div class="game-grid">
   <div class="game-panel"><h3>🧠 Jogo da memória</h3><p>Encontre todos os pares iguais.</p><div class="gamebox"><div class="game-controls"><span id="gameStatus" class="sub" style="margin:0;flex:1">Encontre os pares iguais.</span><button class="btn ghost" onclick="resetGame()">Reiniciar</button></div><div class="memory" id="memory"></div></div></div>
   <div class="game-panel"><h3>⚡ Teste de reflexo</h3><p>Espere a tela ficar verde e toque o mais rápido possível.</p><button class="reaction-pad" id="reactionPad" onclick="reactionClick()">Começar</button><div class="game-result" id="reactionResult">Toque em começar quando estiver pronto. (Melhor tempo: <span id="bestReaction">Nenhum</span>)</div></div>
-  <div class="game-panel"><h3>🔢 Sequência numérica</h3><p>Memorize a ordem dos números e repita.</p><div class="game-controls"><button class="btn secondary" onclick="startSequence()">Nova sequência</button><span id="seqLevelDisplay" class="sub" style="margin-left:auto">Nível 1/20</span></div><div class="number-sequence" id="sequenceButtons"></div><div class="game-result" id="sequenceResult">Prepare sua memória.</div></div>
+  <div class="game-panel"><h3>🔢 Sequência numérica (5 Níveis)</h3><p>Memorize a ordem dos números e repita.</p><div class="game-controls"><button class="btn secondary" onclick="startSequence()">Nova sequência</button><span id="seqLevelDisplay" class="sub" style="margin-left:auto">Nível 1/5</span></div><div class="number-sequence" id="sequenceButtons"></div><div class="game-result" id="sequenceResult">Prepare sua memória.</div></div>
 
   <div class="extra-game-panel">
     <h3>❓ Verdadeiro ou Falso</h3>
@@ -385,9 +385,9 @@ input[type=datetime-local]{min-width:0;max-width:100%;min-height:46px;-webkit-ap
   <div class="sil-wrap" id="silRoot" style="grid-column:1/-1"></div>
 
   <div class="game-panel">
-    <h3>➕ Conta rápida (10 Níveis)</h3>
+    <h3>➕ Conta rápida (5 Níveis)</h3>
     <p>Resolva continhas progressivas escolhendo a alternativa correta.</p>
-    <div class="game-controls"><span id="mathLevel" class="sub">Nível 1/10</span></div>
+    <div class="game-controls"><span id="mathLevel" class="sub">Nível 1/5</span></div>
     <div class="word-display" id="mathQuestion">—</div>
     <div class="mc-options" id="mathOptions"></div>
     <div class="game-controls"><button class="btn ghost" style="width:100%" onclick="newMath()">Nova conta</button></div>
@@ -395,9 +395,9 @@ input[type=datetime-local]{min-width:0;max-width:100%;min-height:46px;-webkit-ap
   </div>
 
   <div class="game-panel">
-    <h3>➖ Subtração rápida (10 Níveis)</h3>
+    <h3>➖ Subtração rápida (5 Níveis)</h3>
     <p>Resolva subtrações progressivas.</p>
-    <div class="game-controls"><span id="extra4Level" class="sub">Nível 1/10</span></div>
+    <div class="game-controls"><span id="extra4Level" class="sub">Nível 1/5</span></div>
     <div class="word-display" id="extra4Question">Toque em “Novo desafio”.</div>
     <div class="mc-options" id="extra4Options"></div>
     <div class="game-controls"><button class="btn secondary" style="width:100%" onclick="newExtra('extra4')">Novo desafio</button></div>
@@ -405,9 +405,9 @@ input[type=datetime-local]{min-width:0;max-width:100%;min-height:46px;-webkit-ap
   </div>
 
   <div class="game-panel">
-    <h3>✖️ Multiplicação (10 Níveis)</h3>
+    <h3>✖️ Multiplicação (5 Níveis)</h3>
     <p>Treine a tabuada avançando os níveis.</p>
-    <div class="game-controls"><span id="extra5Level" class="sub">Nível 1/10</span></div>
+    <div class="game-controls"><span id="extra5Level" class="sub">Nível 1/5</span></div>
     <div class="word-display" id="extra5Question">Toque em “Novo desafio”.</div>
     <div class="mc-options" id="extra5Options"></div>
     <div class="game-controls"><button class="btn secondary" style="width:100%" onclick="newExtra('extra5')">Novo desafio</button></div>
@@ -426,9 +426,9 @@ input[type=datetime-local]{min-width:0;max-width:100%;min-height:46px;-webkit-ap
   </div>
 
   <div class="extra-game-panel">
-    <h3>🔢 Ordem crescente (20 Níveis)</h3>
+    <h3>🔢 Ordem crescente (5 Níveis)</h3>
     <p>Escolha a opção com os números ordenados.</p>
-    <div class="game-controls"><span id="extra8Level" class="sub">Nível 1/20</span></div>
+    <div class="game-controls"><span id="extra8Level" class="sub">Nível 1/5</span></div>
     <div class="word-display" id="extra8Question" style="font-size:20px">Toque em “Novo desafio”.</div>
     <div class="mc-options" id="extra8Options"></div>
     <div class="game-controls"><button class="btn secondary" style="width:100%" onclick="newExtra('extra8')">Novo desafio</button></div>
@@ -436,9 +436,9 @@ input[type=datetime-local]{min-width:0;max-width:100%;min-height:46px;-webkit-ap
   </div>
 
   <div class="extra-game-panel">
-    <h3>🧠 Complete a sequência (20 Níveis)</h3>
+    <h3>🧠 Complete a sequência (5 Níveis)</h3>
     <p>Descubra o próximo número da sequência.</p>
-    <div class="game-controls"><span id="extra13Level" class="sub">Nível 1/20</span></div>
+    <div class="game-controls"><span id="extra13Level" class="sub">Nível 1/5</span></div>
     <div class="word-display" id="extra13Question">Toque em “Novo desafio”.</div>
     <div class="mc-options" id="extra13Options"></div>
     <div class="game-controls"><button class="btn secondary" style="width:100%" onclick="newExtra('extra13')">Novo desafio</button></div>
@@ -455,9 +455,9 @@ input[type=datetime-local]{min-width:0;max-width:100%;min-height:46px;-webkit-ap
   </div>
 
   <div class="extra-game-panel">
-    <h3>📏 Divisível por 3? (20 Níveis)</h3>
+    <h3>📏 Divisível por 3? (5 Níveis)</h3>
     <p>Responda se é divisível por 3.</p>
-    <div class="game-controls"><span id="extra15Level" class="sub">Nível 1/20</span></div>
+    <div class="game-controls"><span id="extra15Level" class="sub">Nível 1/5</span></div>
     <div class="word-display" id="extra15Question">Toque em “Novo desafio”.</div>
     <div class="mc-options" id="extra15Options"></div>
     <div class="game-controls"><button class="btn secondary" style="width:100%" onclick="newExtra('extra15')">Novo desafio</button></div>
@@ -467,9 +467,9 @@ input[type=datetime-local]{min-width:0;max-width:100%;min-height:46px;-webkit-ap
   <div class="extra-game-panel"><h3>⏱️ Desafio dos 5 segundos</h3><p>Tente estimar cinco segundos e pare o cronômetro.</p><div class="game-controls"><button class="btn secondary" onclick="timeStart()">Iniciar</button><button class="btn ghost" onclick="timeStop()">Parar</button></div><div class="word-display" id="timeDisplay">0.0 s</div><div class="game-result" id="timeResult">Tente parar quando achar que passaram 5 segundos.</div></div>
 
   <div class="extra-game-panel">
-    <h3>🏆 Escalada de níveis</h3>
-    <p>A cada acerto você sobe de nível e as contas ficam mais difíceis.</p>
-    <div class="game-controls"><strong id="levelLabel">Nível 1</strong><span id="levelScore" class="sub">0 acertos</span></div>
+    <h3>🏆 Escalada de níveis (5 Níveis)</h3>
+    <p>A cada acerto você sobe de nível (são 5) e as contas ficam mais difíceis.</p>
+    <div class="game-controls"><strong id="levelLabel">Nível 1/5</strong><span id="levelScore" class="sub">0 acertos</span></div>
     <div class="level-progress"><span id="levelBar"></span></div>
     <div class="word-display" id="levelQuestion">Clique em começar!</div>
     <div class="mc-options" id="levelOptions"></div>
@@ -478,9 +478,9 @@ input[type=datetime-local]{min-width:0;max-width:100%;min-height:46px;-webkit-ap
   </div>
 
   <div class="extra-game-panel">
-    <h3>🧘 Pausa de atenção</h3>
+    <h3>🧘 Pausa de atenção (5 Níveis)</h3>
     <p>Observe a sequência de letras e escolha a correta após 2 segundos.</p>
-    <div class="game-controls"><span id="extra24Level" class="sub">Nível 1/20</span></div>
+    <div class="game-controls"><span id="extra24Level" class="sub">Nível 1/5</span></div>
     <div class="word-display" id="extra24Question">Toque em “Novo desafio”.</div>
     <div class="mc-options" id="extra24Options"></div>
     <div class="game-controls"><button class="btn secondary" style="width:100%" onclick="newExtra('extra24')">Novo desafio</button></div>
@@ -511,15 +511,15 @@ input[type=datetime-local]{min-width:0;max-width:100%;min-height:46px;-webkit-ap
 
   <div class="extra-game-panel">
     <h3>⭕ Jogo da velha com IA (Níveis e Conquistas)</h3>
-    <p>Níveis mais altos dão mais conquistas (Nível Mestre dá 10 conquistas!).</p>
+    <p>Cada nível dá 5 conquistas a mais: Nível 1 = 5, Nível 2 = 10 ... Nível 5 = 25 conquistas!</p>
     <div class="game-controls" style="margin-bottom:8px">
       <label class="sub" for="tttLevelSelect" style="margin:0">Nível do PC:</label>
       <select id="tttLevelSelect" onchange="changeTTTLevel()" style="width:auto;padding:4px 8px">
-        <option value="1">Nível 1 (Iniciante - 1 Conquista)</option>
-        <option value="5">Nível 5 (Intermediário - 2 Conquistas)</option>
-        <option value="10">Nível 10 (Avançado - 3 Conquistas)</option>
-        <option value="15">Nível 15 (Difícil - 5 Conquistas)</option>
-        <option value="20" selected>Nível 20 (Mestre - 10 Conquistas!)</option>
+        <option value="1">Nível 1 (Iniciante - 5 Conquistas)</option>
+        <option value="2">Nível 2 (Fácil - 10 Conquistas)</option>
+        <option value="3">Nível 3 (Intermediário - 15 Conquistas)</option>
+        <option value="4">Nível 4 (Difícil - 20 Conquistas)</option>
+        <option value="5" selected>Nível 5 (Mestre - 25 Conquistas!)</option>
       </select>
     </div>
     <div class="ttt-grid" id="tttGrid"></div>
@@ -848,17 +848,35 @@ function reactionClick(){
  }
 }
 
-let sequence=[],sequenceStep=0,sequenceTimer=null,seqLevel=data.gameLevels['seq']||1;
+// ===== Sistema de 5 níveis =====
+// Conquistas ganhas ao concluir cada nível: nível 1 = 1, nível 2 = 1, nível 3 = 3, nível 4 = 8, nível 5 = 15
+const MAX_NIVEL=5;
+const CONQ_NIVEL=[0,1,1,3,8,15];
+function nivelSalvo(key){const v=Number(data.gameLevels[key])||1;return Math.max(1,Math.min(MAX_NIVEL,Math.floor(v)))}
+function salvarNivel(key,v){data.gameLevels[key]=v;lsSet('recomeco_game_levels',JSON.stringify(data.gameLevels))}
+function textoConq(n){return n+(n===1?' conquista':' conquistas')}
+// Dá as conquistas do nível concluído e devolve o próximo nível (volta ao 1 depois do 5)
+function concluirNivel(key,lvl){
+ const premio=CONQ_NIVEL[lvl]||1;
+ addAchievement(premio);
+ const prox=lvl<MAX_NIVEL?lvl+1:1;
+ salvarNivel(key,prox);
+ return {premio,prox,fim:lvl>=MAX_NIVEL};
+}
+
+let sequence=[],sequenceStep=0,sequenceTimer=null,seqLevel=nivelSalvo('seq');
 function startSequence(){
  clearTimeout(sequenceTimer);
- const count=Math.min(3+Math.floor(seqLevel/3),10);
- sequence=[...Array(20)].map((_,i)=>i+1).sort(()=>Math.random()-.5).slice(0,count);
+ seqLevel=nivelSalvo('seq');
+ const count=2+seqLevel; // 3, 4, 5, 6 e 7 números
+ const pool=9+seqLevel*3; // sorteia de 1 até 12, 15, 18, 21 e 24
+ sequence=[...Array(pool)].map((_,i)=>i+1).sort(()=>Math.random()-.5).slice(0,count);
  sequenceStep=0;
  let seqBtns=$('sequenceButtons');if(!seqBtns)return;
  seqBtns.innerHTML='';
- $('seqLevelDisplay').textContent=`Nível ${seqLevel}/20`;
+ $('seqLevelDisplay').textContent=`Nível ${seqLevel}/${MAX_NIVEL}`;
  $('sequenceResult').textContent='Memorize a ordem: '+sequence.join(' • ');
- const waitTime=Math.max(800,3000-(seqLevel*100));
+ const waitTime=Math.max(1200,3200-(seqLevel*400)); // menos tempo para memorizar a cada nível
  sequenceTimer=setTimeout(()=>{
   $('sequenceResult').textContent='Agora toque nos números na ordem em que apareceram.';
   const options=sequence.slice().sort(()=>Math.random()-.5);
@@ -870,16 +888,16 @@ function sequenceGuess(n,button){
  if(n===sequence[sequenceStep]){
   button.disabled=true;button.style.opacity='.35';sequenceStep++;
   if(sequenceStep===sequence.length){
-   if(seqLevel<20){
-    seqLevel++;data.gameLevels['seq']=seqLevel;lsSet('recomeco_game_levels',JSON.stringify(data.gameLevels));
-    $('sequenceResult').textContent='Acertou! Subindo para o Nível '+seqLevel+'! 🎉';
-    setTimeout(startSequence,1200);
-   }else{
-    seqLevel=1;data.gameLevels['seq']=seqLevel;lsSet('recomeco_game_levels',JSON.stringify(data.gameLevels));addAchievement(5);
-    $('sequenceResult').textContent='Parabéns! Concluiu os 20 níveis e ganhou 5 conquistas! Reiniciando no Nível 1. 🎉';
-    sequence=[];renderStats();
-   }
-  }else $('sequenceResult').textContent='Correto! '+sequenceStep+' de '+sequence.length+'. Continue!';
+    const r=concluirNivel('seq',seqLevel);
+    seqLevel=r.prox;
+    if(!r.fim){
+     $('sequenceResult').textContent='Acertou! +'+textoConq(r.premio)+'! Subindo para o Nível '+seqLevel+'! 🎉';
+     setTimeout(startSequence,1500);
+    }else{
+     $('sequenceResult').textContent='Parabéns! Concluiu os 5 níveis! +'+textoConq(r.premio)+'! Reiniciando no Nível 1. 🎉';
+     sequence=[];renderStats();
+    }
+   }else $('sequenceResult').textContent='Correto! '+sequenceStep+' de '+sequence.length+'. Continue!';
  }else{
   $('sequenceResult').textContent='Erro. A sequência era '+sequence.join(' • ')+'. Tente novamente.';
   sequence=[];let seqBtns=$('sequenceButtons');if(seqBtns)Array.from(seqBtns.children).forEach(b=>b.disabled=true);
@@ -913,7 +931,7 @@ function answerTrueFalse(userChoice){
  }
 }
 
-let mathLevel=data.gameLevels['math']||1;
+let mathLevel=nivelSalvo('math');
 let mathValue=0;
 
 // Gera opções de resposta numéricas sem risco de laço infinito
@@ -935,11 +953,12 @@ function numericOptions(target,spread){
 }
 
 function newMath(){
- const max=mathLevel*5;
+ mathLevel=nivelSalvo('math');
+ const max=mathLevel*mathLevel*8+8; // 16, 40, 80, 136 e 208
  const a=2+Math.floor(Math.random()*max),b=1+Math.floor(Math.random()*max);
  mathValue=a+b;
  if($('mathQuestion'))$('mathQuestion').textContent=a+' + '+b+' = ?';
- if($('mathLevel'))$('mathLevel').textContent=`Nível ${mathLevel}/10`;
+ if($('mathLevel'))$('mathLevel').textContent=`Nível ${mathLevel}/${MAX_NIVEL}`;
  if($('mathResult'))$('mathResult').textContent='';
 
  const options=numericOptions(mathValue,3);
@@ -958,14 +977,14 @@ function newMath(){
 
 const extraDefs={
  extra4:()=> {
-  let lvl=data.gameLevels['extra4']||1;
-  let max=lvl*10;
+  let lvl=nivelSalvo('extra4');
+   let max=lvl*lvl*12+8; // 20, 56, 116, 200 e 308
   const a=10+Math.floor(Math.random()*max),b=1+Math.floor(Math.random()*a);
   return [`${a} − ${b} = ?`, a-b];
  },
  extra5:()=> {
-  let lvl=data.gameLevels['extra5']||1;
-  let max=2+Math.floor(lvl*1.2);
+  let lvl=nivelSalvo('extra5');
+   let max=2+lvl*2; // tabuada até 4, 6, 8, 10 e 12
   const a=2+Math.floor(Math.random()*max),b=2+Math.floor(Math.random()*max);
   return [`${a} × ${b} = ?`, a*b];
  },
@@ -974,9 +993,9 @@ const extraDefs={
   return [`Conte: ${'⭐'.repeat(n)}`, n];
  },
  extra8:()=> {
-  let lvl=data.gameLevels['extra8']||1;
-  let count=Math.min(3+Math.floor(lvl/5),6);
-  let min=-10-(lvl*5),max=10+(lvl*5);
+  let lvl=nivelSalvo('extra8');
+   let count=2+lvl; // 3 a 7 números
+   let min=lvl<3?0:-10-(lvl*10),max=10+(lvl*lvl*8);
   let arr=[];
   while(arr.length<count){
    let num=min+Math.floor(Math.random()*(max-min+1));
@@ -986,10 +1005,25 @@ const extraDefs={
   return [`Ordene: ${arr.join(', ')}`, sorted];
  },
  extra13:()=> {
-  let lvl=data.gameLevels['extra13']||1;
-  let a=1+Math.floor(Math.random()*10);
-  let d=lvl+Math.floor(Math.random()*5);
-  return [`${a}, ${a+d}, ${a+2*d}, ${a+3*d}, ?`, a+4*d];
+  let lvl=nivelSalvo('extra13');
+   let a=1+Math.floor(Math.random()*10);
+   if(lvl<=2){ // soma constante, passo pequeno
+    let d=lvl+Math.floor(Math.random()*3);
+    return [`${a}, ${a+d}, ${a+2*d}, ${a+3*d}, ?`, a+4*d];
+   }
+   if(lvl===3){ // passo maior, crescente ou decrescente
+    let d=4+Math.floor(Math.random()*7);
+    if(Math.random()<.5){let b=a+5*d;return [`${b}, ${b-d}, ${b-2*d}, ${b-3*d}, ?`, b-4*d]}
+    return [`${a}, ${a+d}, ${a+2*d}, ${a+3*d}, ?`, a+4*d];
+   }
+   if(lvl===4){ // a diferença entre os termos vai aumentando
+    let d=1+Math.floor(Math.random()*3),inc=1+Math.floor(Math.random()*2);
+    let t=[a];for(let i=0;i<4;i++)t.push(t[i]+d+i*inc);
+    return [`${t.slice(0,4).join(', ')}, ?`, t[4]];
+   }
+   // nível 5: multiplicação constante (dobro ou triplo)
+   let r=2+Math.floor(Math.random()*2),b=1+Math.floor(Math.random()*4);
+   return [`${b}, ${b*r}, ${b*r*r}, ${b*r*r*r}, ?`, b*r*r*r*r];
  },
  extra14:()=> {
   const n=100+Math.floor(Math.random()*900);
@@ -997,14 +1031,14 @@ const extraDefs={
   return [`Some os algarismos de ${n}.`, sum];
  },
  extra15:()=> {
-  let lvl=data.gameLevels['extra15']||1;
-  let max=50+(lvl*50);
+  let lvl=nivelSalvo('extra15');
+   let max=30+lvl*lvl*40; // números até ~70, 190, 390, 670 e 1030
   let n=10+Math.floor(Math.random()*max);
   return [`${n} é divisível por 3?`, n%3===0?'Sim':'Não'];
  },
  extra24:()=> {
-  let lvl=data.gameLevels['extra24']||1;
-  let len=Math.min(3+Math.floor(lvl/4),6);
+  let lvl=nivelSalvo('extra24');
+   let len=2+lvl; // 3 a 7 letras
   const chars='ABCDEFGHIJKLMNOPQRSTUVWXYZ';
   let seq=Array.from({length:len},()=>chars[Math.floor(Math.random()*chars.length)]).join('');
   return [`Memorize: ${seq.split('').join(' ')} (some após 2s)`, seq];
@@ -1020,10 +1054,9 @@ function newExtra(id){
  qEl.textContent=res[0];if(rEl)rEl.textContent='';if(container)container.innerHTML='';
 
  if(['extra4','extra5','extra8','extra13','extra15','extra24'].includes(id)){
-  let lvl=data.gameLevels[id]||1;
-  let maxLevel=['extra4','extra5'].includes(id)?10:20;
-  const lvlEl=$(id+'Level');
-  if(lvlEl)lvlEl.textContent=`Nível ${lvl}/${maxLevel}`;
+  let lvl=nivelSalvo(id);
+   const lvlEl=$(id+'Level');
+   if(lvlEl)lvlEl.textContent=`Nível ${lvl}/${MAX_NIVEL}`;
  }
 
  if(id==='extra24'){
@@ -1042,7 +1075,8 @@ function newExtra(id){
   attempts++;
   let fake;
   if(typeof target==='number'){
-   fake=target+(Math.floor(Math.random()*7)-3);
+   const sp=(id==='extra13'&&nivelSalvo(id)>=4)?6:3;
+    fake=target+(Math.floor(Math.random()*(sp*2+1))-sp);
    if(fake!==target&&fake>=0&&!options.includes(fake))options.push(fake);
   }else if(id==='extra15'){
    fake=target==='Sim'?'Não':'Sim';
@@ -1081,32 +1115,29 @@ function checkMC(id,selected,target){
  if(String(selected)===String(target)){
   rEl.textContent='Correto! Muito bem! 🎉';
   if(id==='math'){
-   if(mathLevel<10){
-    mathLevel++;data.gameLevels['math']=mathLevel;lsSet('recomeco_game_levels',JSON.stringify(data.gameLevels));
-    rEl.textContent=`Correto! Avançou para o Nível ${mathLevel}/10 🎉`;
-    setTimeout(newMath,1200);
-   }else{
-    mathLevel=1;data.gameLevels['math']=mathLevel;lsSet('recomeco_game_levels',JSON.stringify(data.gameLevels));addAchievement(3);
-    rEl.textContent=`Parabéns! Completou os 10 níveis e ganhou 3 conquistas! 🌟`;
-    setTimeout(newMath,1500);
+    const r=concluirNivel('math',mathLevel);
+    mathLevel=r.prox;
+    if(!r.fim){
+     rEl.textContent=`Correto! +${textoConq(r.premio)}! Avançou para o Nível ${mathLevel}/${MAX_NIVEL} 🎉`;
+     setTimeout(newMath,1500);
+    }else{
+     rEl.textContent=`Parabéns! Completou os 5 níveis! +${textoConq(r.premio)}! 🌟`;
+     setTimeout(newMath,1800);
+    }
+    renderStats();
+    return;
    }
-   renderStats();
-   return;
-  }
-  if(['extra4','extra5','extra8','extra13','extra15','extra24'].includes(id)){
-   let lvl=data.gameLevels[id]||1;
-   let maxLevel=['extra4','extra5'].includes(id)?10:20;
-   if(lvl<maxLevel){
-    lvl++;data.gameLevels[id]=lvl;lsSet('recomeco_game_levels',JSON.stringify(data.gameLevels));
-    rEl.textContent=`Correto! Avançou para o Nível ${lvl}/${maxLevel}! 🎉`;
-    setTimeout(()=>newExtra(id),1200);
-   }else{
-    data.gameLevels[id]=1;lsSet('recomeco_game_levels',JSON.stringify(data.gameLevels));
-    addAchievement(maxLevel===10?3:5);
-    rEl.textContent=`Correto! Nível Máximo concluído! Bônus ganho. 🌟`;
-    setTimeout(()=>newExtra(id),1500);
-   }
-   renderStats();
+   if(['extra4','extra5','extra8','extra13','extra15','extra24'].includes(id)){
+    let lvl=nivelSalvo(id);
+    const r=concluirNivel(id,lvl);
+    if(!r.fim){
+     rEl.textContent=`Correto! +${textoConq(r.premio)}! Avançou para o Nível ${r.prox}/${MAX_NIVEL}! 🎉`;
+     setTimeout(()=>newExtra(id),1500);
+    }else{
+     rEl.textContent=`Correto! Nível 5 concluído! +${textoConq(r.premio)}! 🌟`;
+     setTimeout(()=>newExtra(id),1800);
+    }
+    renderStats();
   }else{
    setTimeout(()=>newExtra(id),1500);
   }
@@ -1117,22 +1148,21 @@ function checkMC(id,selected,target){
 
 let level=1,levelAnswer=0,levelCorrect=0;
 function levelStart(){
- let a,b,op;const max=Math.min(12+level*9,120);
- if(level<5){a=2+Math.floor(Math.random()*max);b=2+Math.floor(Math.random()*max);op='+';levelAnswer=a+b}
- else if(level<10){a=10+Math.floor(Math.random()*max);b=1+Math.floor(Math.random()*a);op='−';levelAnswer=a-b}
- else if(level<15){a=2+Math.floor(Math.random()*(3+level));b=2+Math.floor(Math.random()*3+level);op='×';levelAnswer=a*b}
- else{
-  b=2+Math.floor(Math.random()*10);
-  const quot=2+Math.floor(Math.random()*10);
-  a=b*quot;levelAnswer=quot;op='÷';
- }
+ let a,b,op;
+ if(level<1||level>MAX_NIVEL)level=1;
+ const R=n=>Math.floor(Math.random()*n);
+ if(level===1){a=2+R(19);b=2+R(19);op='+';levelAnswer=a+b}                  // somas até ~40
+ else if(level===2){a=20+R(61);b=5+R(a-10);op='−';levelAnswer=a-b}           // subtrações até 80
+ else if(level===3){a=2+R(9);b=2+R(9);op='×';levelAnswer=a*b}                // tabuada até 10
+ else if(level===4){b=3+R(10);const q=3+R(10);a=b*q;op='÷';levelAnswer=q}     // divisões exatas
+ else{a=11+R(14);b=6+R(9);op='×';levelAnswer=a*b}                            // multiplicações maiores
  if($('levelQuestion'))$('levelQuestion').textContent=a+' '+op+' '+b+' = ?';
  if($('levelResult'))$('levelResult').textContent='Escolha a alternativa correta.';
- if($('levelLabel'))$('levelLabel').textContent='Nível '+level;
+ if($('levelLabel'))$('levelLabel').textContent='Nível '+level+'/'+MAX_NIVEL;
  if($('levelScore'))$('levelScore').textContent=levelCorrect+' acertos';
- if($('levelBar'))$('levelBar').style.width=Math.min(100,level*5)+'%';
+ if($('levelBar'))$('levelBar').style.width=(level*20)+'%';
 
- const options=numericOptions(levelAnswer,3);
+ const options=numericOptions(levelAnswer,level<3?3:(level<5?5:10));
 
  const container=$('levelOptions');
  if(container){
@@ -1141,17 +1171,28 @@ function levelStart(){
    let btn=document.createElement('button');
    btn.textContent=opt;
    btn.onclick=()=>{
+    if(container.dataset.done)return;
     if(opt===levelAnswer){
-     level++;levelCorrect++;
-     $('levelResult').textContent='Acertou! Avançou para o nível '+level+'!';
-     $('levelLabel').textContent='Nível '+level;$('levelScore').textContent=levelCorrect+' acertos';$('levelBar').style.width=Math.min(100,level*5)+'%';
-     setTimeout(levelStart,1200);
+     container.dataset.done='1';
+     levelCorrect++;
+     const premio=CONQ_NIVEL[level]||1;
+     addAchievement(premio);
+     if(level<MAX_NIVEL){
+      level++;
+      $('levelResult').textContent='Acertou! +'+textoConq(premio)+'! Avançou para o nível '+level+'!';
+     }else{
+      level=1;
+      $('levelResult').textContent='Parabéns! Concluiu os 5 níveis! +'+textoConq(premio)+'! Voltando ao nível 1. 🌟';
+     }
+     $('levelLabel').textContent='Nível '+level+'/'+MAX_NIVEL;$('levelScore').textContent=levelCorrect+' acertos';$('levelBar').style.width=(level*20)+'%';
+     setTimeout(levelStart,1500);
     }else{
      $('levelResult').textContent='Resposta incorreta. Tente novamente.';
     }
    };
    container.append(btn);
   });
+  delete container.dataset.done;
  }
 }
 
@@ -1211,7 +1252,7 @@ function colorGuess(color){
 
 let tttBoard=['','','','','','','','',''];
 let tttTurn='X';
-let tttLevel=20;
+let tttLevel=5;
 
 function changeTTTLevel(){
  tttLevel=Number($('tttLevelSelect').value);
@@ -1234,7 +1275,7 @@ function tttClick(i){
  tttBoard[i]='X';
  renderTTT();
  if(checkTTTWin('X')){
-  let reward=tttLevel===20?10:(tttLevel>=15?5:(tttLevel>=10?3:(tttLevel>=5?2:1)));
+  let reward=tttLevel*5; // 5 conquistas por nível: nível 1 = 5, nível 2 = 10, ... nível 5 = 25
   addAchievement(reward);
   if($('tttResult'))$('tttResult').innerHTML=`Você venceu! 🎉 Ganhou <b>${reward} conquista(s)</b>!`;
   tttTurn='';
@@ -1271,7 +1312,7 @@ function tttCPUMove(){
  let empty=tttBoard.map((v,idx)=>v===''?idx:null).filter(v=>v!==null);
  if(empty.length===0)return;
  let chosen;
- let smartChance=tttLevel/20;
+ let smartChance=tttLevel/5;
  if(Math.random()<smartChance){
   chosen=findBestMove(tttBoard,'O');
   if(chosen===-1||chosen===undefined){
